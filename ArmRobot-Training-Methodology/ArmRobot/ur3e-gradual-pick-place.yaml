@@ -1,0 +1,209 @@
+behaviors:
+  UR3eArmGripper:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 128
+      buffer_size: 1024
+      learning_rate: 3.0e-05
+    init_path: results/ur3e-fixed-pick-place-01/best-checkpoints/lesson-12/UR3eArmGripper-4310379.pt
+    checkpoint_interval: 10000
+    keep_checkpoints: 12
+    max_steps: 80000000
+    summary_freq: 2000
+environment_parameters:
+  physical_lesson:
+    curriculum:
+    - name: Grasp
+      value: 30.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Lift5mm
+      value: 31.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Lift10mm
+      value: 32.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Lift20mm
+      value: 33.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Lift30mm
+      value: 34.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Hold30mm
+      value: 35.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Approach2.5Percent
+      value: 40.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Approach5Percent
+      value: 41.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Approach7.5Percent
+      value: 42.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Approach10Percent
+      value: 43.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Approach15Percent
+      value: 44.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Approach20Percent
+      value: 45.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Approach30Percent
+      value: 46.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Approach45Percent
+      value: 47.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Approach60Percent
+      value: 48.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Approach80Percent
+      value: 49.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Approach100Percent
+      value: 50.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Carry10Percent
+      value: 60.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Carry35Percent
+      value: 61.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: Carry65Percent
+      value: 62.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: HoldAboveTarget
+      value: 63.0
+      completion_criteria:
+        behavior: UR3eArmGripper
+        measure: reward
+        min_lesson_length: 100
+        signal_smoothing: false
+        threshold: 0.795
+        require_reset: false
+    - name: PlaceOnTarget
+      value: 5.0
+  fixed_cube_task: 1.0
+  require_placement: 1.0
+  gradual_task: 1.0

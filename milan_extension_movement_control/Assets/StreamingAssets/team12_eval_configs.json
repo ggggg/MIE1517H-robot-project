@@ -1,0 +1,1357 @@
+{
+ "seed": 1001,
+ "val": [
+  {
+   "shape": 0,
+   "size": 0.054,
+   "objR": 0.213,
+   "objThetaDeg": 273.7,
+   "objYawDeg": 310.6,
+   "goalR": 0.22,
+   "goalThetaDeg": 324.9
+  },
+  {
+   "shape": 1,
+   "size": 0.054,
+   "objR": 0.289,
+   "objThetaDeg": 134.8,
+   "objYawDeg": 233.6,
+   "goalR": 0.288,
+   "goalThetaDeg": 206.0
+  },
+  {
+   "shape": 2,
+   "size": 0.048,
+   "objR": 0.211,
+   "objThetaDeg": 265.4,
+   "objYawDeg": 255.1,
+   "goalR": 0.403,
+   "goalThetaDeg": 257.4
+  },
+  {
+   "shape": 0,
+   "size": 0.05,
+   "objR": 0.362,
+   "objThetaDeg": 67.5,
+   "objYawDeg": 180.7,
+   "goalR": 0.397,
+   "goalThetaDeg": 333.5
+  },
+  {
+   "shape": 1,
+   "size": 0.031,
+   "objR": 0.393,
+   "objThetaDeg": 229.1,
+   "objYawDeg": 146.4,
+   "goalR": 0.229,
+   "goalThetaDeg": 310.6
+  },
+  {
+   "shape": 2,
+   "size": 0.038,
+   "objR": 0.33,
+   "objThetaDeg": 27.1,
+   "objYawDeg": 200.3,
+   "goalR": 0.286,
+   "goalThetaDeg": 110.4
+  },
+  {
+   "shape": 0,
+   "size": 0.035,
+   "objR": 0.208,
+   "objThetaDeg": 314.4,
+   "objYawDeg": 218.8,
+   "goalR": 0.201,
+   "goalThetaDeg": 208.6
+  },
+  {
+   "shape": 1,
+   "size": 0.053,
+   "objR": 0.244,
+   "objThetaDeg": 334.6,
+   "objYawDeg": 303.2,
+   "goalR": 0.248,
+   "goalThetaDeg": 13.9
+  },
+  {
+   "shape": 2,
+   "size": 0.041,
+   "objR": 0.24,
+   "objThetaDeg": 340.6,
+   "objYawDeg": 41.4,
+   "goalR": 0.209,
+   "goalThetaDeg": 32.1
+  },
+  {
+   "shape": 0,
+   "size": 0.046,
+   "objR": 0.279,
+   "objThetaDeg": 7.7,
+   "objYawDeg": 241.4,
+   "goalR": 0.228,
+   "goalThetaDeg": 43.7
+  },
+  {
+   "shape": 1,
+   "size": 0.044,
+   "objR": 0.343,
+   "objThetaDeg": 95.3,
+   "objYawDeg": 298.2,
+   "goalR": 0.221,
+   "goalThetaDeg": 324.1
+  },
+  {
+   "shape": 2,
+   "size": 0.037,
+   "objR": 0.226,
+   "objThetaDeg": 72.5,
+   "objYawDeg": 200.6,
+   "goalR": 0.397,
+   "goalThetaDeg": 38.8
+  },
+  {
+   "shape": 0,
+   "size": 0.048,
+   "objR": 0.316,
+   "objThetaDeg": 171.0,
+   "objYawDeg": 282.5,
+   "goalR": 0.255,
+   "goalThetaDeg": 324.4
+  },
+  {
+   "shape": 1,
+   "size": 0.04,
+   "objR": 0.286,
+   "objThetaDeg": 180.9,
+   "objYawDeg": 194.9,
+   "goalR": 0.355,
+   "goalThetaDeg": 294.0
+  },
+  {
+   "shape": 2,
+   "size": 0.057,
+   "objR": 0.228,
+   "objThetaDeg": 66.3,
+   "objYawDeg": 276.7,
+   "goalR": 0.372,
+   "goalThetaDeg": 91.3
+  },
+  {
+   "shape": 0,
+   "size": 0.056,
+   "objR": 0.391,
+   "objThetaDeg": 22.6,
+   "objYawDeg": 41.2,
+   "goalR": 0.221,
+   "goalThetaDeg": 311.6
+  },
+  {
+   "shape": 1,
+   "size": 0.056,
+   "objR": 0.255,
+   "objThetaDeg": 320.5,
+   "objYawDeg": 72.4,
+   "goalR": 0.303,
+   "goalThetaDeg": 190.6
+  },
+  {
+   "shape": 2,
+   "size": 0.047,
+   "objR": 0.227,
+   "objThetaDeg": 21.5,
+   "objYawDeg": 320.4,
+   "goalR": 0.372,
+   "goalThetaDeg": 180.3
+  },
+  {
+   "shape": 0,
+   "size": 0.05,
+   "objR": 0.375,
+   "objThetaDeg": 22.8,
+   "objYawDeg": 86.7,
+   "goalR": 0.358,
+   "goalThetaDeg": 233.4
+  },
+  {
+   "shape": 1,
+   "size": 0.043,
+   "objR": 0.231,
+   "objThetaDeg": 22.6,
+   "objYawDeg": 100.9,
+   "goalR": 0.336,
+   "goalThetaDeg": 161.3
+  },
+  {
+   "shape": 2,
+   "size": 0.049,
+   "objR": 0.404,
+   "objThetaDeg": 174.2,
+   "objYawDeg": 92.5,
+   "goalR": 0.396,
+   "goalThetaDeg": 347.0
+  },
+  {
+   "shape": 0,
+   "size": 0.044,
+   "objR": 0.399,
+   "objThetaDeg": 157.1,
+   "objYawDeg": 45.2,
+   "goalR": 0.315,
+   "goalThetaDeg": 331.9
+  },
+  {
+   "shape": 1,
+   "size": 0.051,
+   "objR": 0.247,
+   "objThetaDeg": 35.1,
+   "objYawDeg": 346.2,
+   "goalR": 0.342,
+   "goalThetaDeg": 216.0
+  },
+  {
+   "shape": 2,
+   "size": 0.052,
+   "objR": 0.397,
+   "objThetaDeg": 277.8,
+   "objYawDeg": 173.7,
+   "goalR": 0.237,
+   "goalThetaDeg": 56.7
+  },
+  {
+   "shape": 0,
+   "size": 0.046,
+   "objR": 0.262,
+   "objThetaDeg": 324.2,
+   "objYawDeg": 140.5,
+   "goalR": 0.386,
+   "goalThetaDeg": 0.8
+  },
+  {
+   "shape": 1,
+   "size": 0.034,
+   "objR": 0.391,
+   "objThetaDeg": 196.0,
+   "objYawDeg": 109.2,
+   "goalR": 0.332,
+   "goalThetaDeg": 133.7
+  },
+  {
+   "shape": 2,
+   "size": 0.047,
+   "objR": 0.395,
+   "objThetaDeg": 181.6,
+   "objYawDeg": 255.9,
+   "goalR": 0.298,
+   "goalThetaDeg": 143.7
+  },
+  {
+   "shape": 0,
+   "size": 0.048,
+   "objR": 0.248,
+   "objThetaDeg": 190.9,
+   "objYawDeg": 320.6,
+   "goalR": 0.362,
+   "goalThetaDeg": 127.0
+  },
+  {
+   "shape": 1,
+   "size": 0.034,
+   "objR": 0.211,
+   "objThetaDeg": 151.4,
+   "objYawDeg": 73.1,
+   "goalR": 0.293,
+   "goalThetaDeg": 74.1
+  },
+  {
+   "shape": 2,
+   "size": 0.052,
+   "objR": 0.226,
+   "objThetaDeg": 238.0,
+   "objYawDeg": 145.5,
+   "goalR": 0.353,
+   "goalThetaDeg": 350.5
+  },
+  {
+   "shape": 0,
+   "size": 0.043,
+   "objR": 0.214,
+   "objThetaDeg": 161.2,
+   "objYawDeg": 321.2,
+   "goalR": 0.304,
+   "goalThetaDeg": 221.9
+  },
+  {
+   "shape": 1,
+   "size": 0.031,
+   "objR": 0.223,
+   "objThetaDeg": 18.4,
+   "objYawDeg": 259.9,
+   "goalR": 0.276,
+   "goalThetaDeg": 321.2
+  },
+  {
+   "shape": 2,
+   "size": 0.049,
+   "objR": 0.215,
+   "objThetaDeg": 357.1,
+   "objYawDeg": 213.4,
+   "goalR": 0.207,
+   "goalThetaDeg": 48.6
+  },
+  {
+   "shape": 0,
+   "size": 0.055,
+   "objR": 0.394,
+   "objThetaDeg": 266.5,
+   "objYawDeg": 61.0,
+   "goalR": 0.272,
+   "goalThetaDeg": 217.6
+  },
+  {
+   "shape": 1,
+   "size": 0.057,
+   "objR": 0.349,
+   "objThetaDeg": 190.9,
+   "objYawDeg": 105.1,
+   "goalR": 0.324,
+   "goalThetaDeg": 145.1
+  },
+  {
+   "shape": 2,
+   "size": 0.038,
+   "objR": 0.244,
+   "objThetaDeg": 10.7,
+   "objYawDeg": 170.6,
+   "goalR": 0.378,
+   "goalThetaDeg": 42.9
+  },
+  {
+   "shape": 0,
+   "size": 0.06,
+   "objR": 0.367,
+   "objThetaDeg": 265.5,
+   "objYawDeg": 115.0,
+   "goalR": 0.37,
+   "goalThetaDeg": 214.1
+  },
+  {
+   "shape": 1,
+   "size": 0.045,
+   "objR": 0.204,
+   "objThetaDeg": 27.6,
+   "objYawDeg": 234.3,
+   "goalR": 0.217,
+   "goalThetaDeg": 318.8
+  },
+  {
+   "shape": 2,
+   "size": 0.033,
+   "objR": 0.382,
+   "objThetaDeg": 208.3,
+   "objYawDeg": 222.7,
+   "goalR": 0.329,
+   "goalThetaDeg": 8.7
+  },
+  {
+   "shape": 0,
+   "size": 0.049,
+   "objR": 0.27,
+   "objThetaDeg": 306.3,
+   "objYawDeg": 148.4,
+   "goalR": 0.203,
+   "goalThetaDeg": 197.9
+  },
+  {
+   "shape": 1,
+   "size": 0.05,
+   "objR": 0.371,
+   "objThetaDeg": 337.7,
+   "objYawDeg": 319.4,
+   "goalR": 0.298,
+   "goalThetaDeg": 38.3
+  },
+  {
+   "shape": 2,
+   "size": 0.038,
+   "objR": 0.351,
+   "objThetaDeg": 190.1,
+   "objYawDeg": 98.3,
+   "goalR": 0.223,
+   "goalThetaDeg": 288.7
+  },
+  {
+   "shape": 0,
+   "size": 0.046,
+   "objR": 0.33,
+   "objThetaDeg": 238.8,
+   "objYawDeg": 127.0,
+   "goalR": 0.262,
+   "goalThetaDeg": 298.9
+  },
+  {
+   "shape": 1,
+   "size": 0.05,
+   "objR": 0.239,
+   "objThetaDeg": 349.6,
+   "objYawDeg": 338.2,
+   "goalR": 0.319,
+   "goalThetaDeg": 35.4
+  },
+  {
+   "shape": 2,
+   "size": 0.051,
+   "objR": 0.216,
+   "objThetaDeg": 278.6,
+   "objYawDeg": 206.4,
+   "goalR": 0.407,
+   "goalThetaDeg": 352.6
+  },
+  {
+   "shape": 0,
+   "size": 0.052,
+   "objR": 0.362,
+   "objThetaDeg": 247.4,
+   "objYawDeg": 212.0,
+   "goalR": 0.346,
+   "goalThetaDeg": 159.6
+  },
+  {
+   "shape": 1,
+   "size": 0.044,
+   "objR": 0.25,
+   "objThetaDeg": 269.4,
+   "objYawDeg": 275.3,
+   "goalR": 0.29,
+   "goalThetaDeg": 16.1
+  },
+  {
+   "shape": 2,
+   "size": 0.048,
+   "objR": 0.294,
+   "objThetaDeg": 354.2,
+   "objYawDeg": 150.4,
+   "goalR": 0.309,
+   "goalThetaDeg": 82.2
+  },
+  {
+   "shape": 0,
+   "size": 0.056,
+   "objR": 0.209,
+   "objThetaDeg": 307.8,
+   "objYawDeg": 333.7,
+   "goalR": 0.298,
+   "goalThetaDeg": 122.2
+  },
+  {
+   "shape": 1,
+   "size": 0.038,
+   "objR": 0.208,
+   "objThetaDeg": 269.7,
+   "objYawDeg": 69.4,
+   "goalR": 0.352,
+   "goalThetaDeg": 79.2
+  }
+ ],
+ "test": [
+  {
+   "shape": 0,
+   "size": 0.054,
+   "objR": 0.31,
+   "objThetaDeg": 279.9,
+   "objYawDeg": 203.1,
+   "goalR": 0.394,
+   "goalThetaDeg": 318.6
+  },
+  {
+   "shape": 1,
+   "size": 0.049,
+   "objR": 0.2,
+   "objThetaDeg": 96.2,
+   "objYawDeg": 184.5,
+   "goalR": 0.419,
+   "goalThetaDeg": 18.9
+  },
+  {
+   "shape": 2,
+   "size": 0.056,
+   "objR": 0.393,
+   "objThetaDeg": 9.6,
+   "objYawDeg": 5.5,
+   "goalR": 0.238,
+   "goalThetaDeg": 142.8
+  },
+  {
+   "shape": 3,
+   "size": 0.04,
+   "objR": 0.313,
+   "objThetaDeg": 206.7,
+   "objYawDeg": 143.0,
+   "goalR": 0.203,
+   "goalThetaDeg": 126.2
+  },
+  {
+   "shape": 1,
+   "size": 0.064,
+   "objR": 0.387,
+   "objThetaDeg": 331.9,
+   "objYawDeg": 214.6,
+   "goalR": 0.419,
+   "goalThetaDeg": 283.4
+  },
+  {
+   "shape": 2,
+   "size": 0.038,
+   "objR": 0.258,
+   "objThetaDeg": 138.4,
+   "objYawDeg": 158.9,
+   "goalR": 0.286,
+   "goalThetaDeg": 171.5
+  },
+  {
+   "shape": 0,
+   "size": 0.057,
+   "objR": 0.218,
+   "objThetaDeg": 47.2,
+   "objYawDeg": 62.0,
+   "goalR": 0.211,
+   "goalThetaDeg": 237.0
+  },
+  {
+   "shape": 3,
+   "size": 0.058,
+   "objR": 0.232,
+   "objThetaDeg": 83.8,
+   "objYawDeg": 200.7,
+   "goalR": 0.248,
+   "goalThetaDeg": 23.6
+  },
+  {
+   "shape": 2,
+   "size": 0.045,
+   "objR": 0.378,
+   "objThetaDeg": 112.6,
+   "objYawDeg": 115.5,
+   "goalR": 0.335,
+   "goalThetaDeg": 0.3
+  },
+  {
+   "shape": 0,
+   "size": 0.05,
+   "objR": 0.319,
+   "objThetaDeg": 266.7,
+   "objYawDeg": 256.8,
+   "goalR": 0.402,
+   "goalThetaDeg": 328.7
+  },
+  {
+   "shape": 1,
+   "size": 0.06,
+   "objR": 0.301,
+   "objThetaDeg": 121.9,
+   "objYawDeg": 221.7,
+   "goalR": 0.327,
+   "goalThetaDeg": 266.1
+  },
+  {
+   "shape": 3,
+   "size": 0.058,
+   "objR": 0.28,
+   "objThetaDeg": 170.5,
+   "objYawDeg": 298.0,
+   "goalR": 0.343,
+   "goalThetaDeg": 359.8
+  },
+  {
+   "shape": 0,
+   "size": 0.061,
+   "objR": 0.355,
+   "objThetaDeg": 133.2,
+   "objYawDeg": 106.8,
+   "goalR": 0.251,
+   "goalThetaDeg": 78.8
+  },
+  {
+   "shape": 1,
+   "size": 0.058,
+   "objR": 0.331,
+   "objThetaDeg": 360.0,
+   "objYawDeg": 252.7,
+   "goalR": 0.268,
+   "goalThetaDeg": 148.8
+  },
+  {
+   "shape": 2,
+   "size": 0.032,
+   "objR": 0.236,
+   "objThetaDeg": 141.5,
+   "objYawDeg": 322.3,
+   "goalR": 0.364,
+   "goalThetaDeg": 203.1
+  },
+  {
+   "shape": 3,
+   "size": 0.039,
+   "objR": 0.234,
+   "objThetaDeg": 290.1,
+   "objYawDeg": 83.4,
+   "goalR": 0.2,
+   "goalThetaDeg": 61.0
+  },
+  {
+   "shape": 1,
+   "size": 0.056,
+   "objR": 0.276,
+   "objThetaDeg": 3.8,
+   "objYawDeg": 253.2,
+   "goalR": 0.413,
+   "goalThetaDeg": 313.4
+  },
+  {
+   "shape": 2,
+   "size": 0.054,
+   "objR": 0.417,
+   "objThetaDeg": 259.7,
+   "objYawDeg": 130.6,
+   "goalR": 0.284,
+   "goalThetaDeg": 50.7
+  },
+  {
+   "shape": 0,
+   "size": 0.054,
+   "objR": 0.209,
+   "objThetaDeg": 115.5,
+   "objYawDeg": 309.2,
+   "goalR": 0.246,
+   "goalThetaDeg": 336.3
+  },
+  {
+   "shape": 3,
+   "size": 0.05,
+   "objR": 0.341,
+   "objThetaDeg": 210.2,
+   "objYawDeg": 212.1,
+   "goalR": 0.367,
+   "goalThetaDeg": 299.3
+  },
+  {
+   "shape": 2,
+   "size": 0.031,
+   "objR": 0.42,
+   "objThetaDeg": 110.1,
+   "objYawDeg": 132.4,
+   "goalR": 0.418,
+   "goalThetaDeg": 195.1
+  },
+  {
+   "shape": 0,
+   "size": 0.027,
+   "objR": 0.401,
+   "objThetaDeg": 58.3,
+   "objYawDeg": 332.9,
+   "goalR": 0.372,
+   "goalThetaDeg": 353.3
+  },
+  {
+   "shape": 1,
+   "size": 0.061,
+   "objR": 0.308,
+   "objThetaDeg": 10.2,
+   "objYawDeg": 295.0,
+   "goalR": 0.363,
+   "goalThetaDeg": 125.1
+  },
+  {
+   "shape": 3,
+   "size": 0.054,
+   "objR": 0.235,
+   "objThetaDeg": 125.9,
+   "objYawDeg": 352.1,
+   "goalR": 0.245,
+   "goalThetaDeg": 289.9
+  },
+  {
+   "shape": 0,
+   "size": 0.057,
+   "objR": 0.375,
+   "objThetaDeg": 1.3,
+   "objYawDeg": 88.7,
+   "goalR": 0.38,
+   "goalThetaDeg": 303.3
+  },
+  {
+   "shape": 1,
+   "size": 0.053,
+   "objR": 0.408,
+   "objThetaDeg": 65.3,
+   "objYawDeg": 12.0,
+   "goalR": 0.237,
+   "goalThetaDeg": 0.9
+  },
+  {
+   "shape": 2,
+   "size": 0.043,
+   "objR": 0.25,
+   "objThetaDeg": 350.3,
+   "objYawDeg": 188.5,
+   "goalR": 0.22,
+   "goalThetaDeg": 29.3
+  },
+  {
+   "shape": 3,
+   "size": 0.026,
+   "objR": 0.367,
+   "objThetaDeg": 133.3,
+   "objYawDeg": 307.5,
+   "goalR": 0.286,
+   "goalThetaDeg": 232.7
+  },
+  {
+   "shape": 1,
+   "size": 0.062,
+   "objR": 0.229,
+   "objThetaDeg": 53.4,
+   "objYawDeg": 227.6,
+   "goalR": 0.34,
+   "goalThetaDeg": 263.7
+  },
+  {
+   "shape": 2,
+   "size": 0.041,
+   "objR": 0.305,
+   "objThetaDeg": 127.8,
+   "objYawDeg": 59.2,
+   "goalR": 0.213,
+   "goalThetaDeg": 310.4
+  },
+  {
+   "shape": 0,
+   "size": 0.042,
+   "objR": 0.212,
+   "objThetaDeg": 44.7,
+   "objYawDeg": 351.9,
+   "goalR": 0.298,
+   "goalThetaDeg": 138.0
+  },
+  {
+   "shape": 3,
+   "size": 0.048,
+   "objR": 0.272,
+   "objThetaDeg": 268.1,
+   "objYawDeg": 48.0,
+   "goalR": 0.243,
+   "goalThetaDeg": 140.4
+  },
+  {
+   "shape": 2,
+   "size": 0.027,
+   "objR": 0.236,
+   "objThetaDeg": 131.4,
+   "objYawDeg": 236.9,
+   "goalR": 0.388,
+   "goalThetaDeg": 51.9
+  },
+  {
+   "shape": 0,
+   "size": 0.027,
+   "objR": 0.333,
+   "objThetaDeg": 183.5,
+   "objYawDeg": 335.7,
+   "goalR": 0.283,
+   "goalThetaDeg": 267.4
+  },
+  {
+   "shape": 1,
+   "size": 0.046,
+   "objR": 0.241,
+   "objThetaDeg": 17.2,
+   "objYawDeg": 167.6,
+   "goalR": 0.313,
+   "goalThetaDeg": 162.6
+  },
+  {
+   "shape": 3,
+   "size": 0.06,
+   "objR": 0.295,
+   "objThetaDeg": 78.0,
+   "objYawDeg": 118.5,
+   "goalR": 0.283,
+   "goalThetaDeg": 39.9
+  },
+  {
+   "shape": 0,
+   "size": 0.027,
+   "objR": 0.23,
+   "objThetaDeg": 337.6,
+   "objYawDeg": 34.9,
+   "goalR": 0.381,
+   "goalThetaDeg": 120.8
+  },
+  {
+   "shape": 1,
+   "size": 0.05,
+   "objR": 0.395,
+   "objThetaDeg": 80.4,
+   "objYawDeg": 88.0,
+   "goalR": 0.224,
+   "goalThetaDeg": 103.6
+  },
+  {
+   "shape": 2,
+   "size": 0.025,
+   "objR": 0.256,
+   "objThetaDeg": 159.4,
+   "objYawDeg": 177.0,
+   "goalR": 0.399,
+   "goalThetaDeg": 186.5
+  },
+  {
+   "shape": 3,
+   "size": 0.062,
+   "objR": 0.359,
+   "objThetaDeg": 121.5,
+   "objYawDeg": 26.0,
+   "goalR": 0.203,
+   "goalThetaDeg": 338.0
+  },
+  {
+   "shape": 1,
+   "size": 0.045,
+   "objR": 0.257,
+   "objThetaDeg": 146.4,
+   "objYawDeg": 167.9,
+   "goalR": 0.299,
+   "goalThetaDeg": 312.2
+  },
+  {
+   "shape": 2,
+   "size": 0.039,
+   "objR": 0.391,
+   "objThetaDeg": 174.6,
+   "objYawDeg": 5.2,
+   "goalR": 0.4,
+   "goalThetaDeg": 250.0
+  },
+  {
+   "shape": 0,
+   "size": 0.035,
+   "objR": 0.345,
+   "objThetaDeg": 299.6,
+   "objYawDeg": 256.8,
+   "goalR": 0.375,
+   "goalThetaDeg": 209.5
+  },
+  {
+   "shape": 3,
+   "size": 0.04,
+   "objR": 0.25,
+   "objThetaDeg": 230.7,
+   "objYawDeg": 216.6,
+   "goalR": 0.241,
+   "goalThetaDeg": 301.7
+  },
+  {
+   "shape": 2,
+   "size": 0.038,
+   "objR": 0.335,
+   "objThetaDeg": 145.6,
+   "objYawDeg": 333.9,
+   "goalR": 0.259,
+   "goalThetaDeg": 302.6
+  },
+  {
+   "shape": 0,
+   "size": 0.058,
+   "objR": 0.297,
+   "objThetaDeg": 203.4,
+   "objYawDeg": 123.5,
+   "goalR": 0.327,
+   "goalThetaDeg": 333.9
+  },
+  {
+   "shape": 1,
+   "size": 0.041,
+   "objR": 0.315,
+   "objThetaDeg": 187.0,
+   "objYawDeg": 266.4,
+   "goalR": 0.286,
+   "goalThetaDeg": 324.4
+  },
+  {
+   "shape": 3,
+   "size": 0.062,
+   "objR": 0.326,
+   "objThetaDeg": 147.7,
+   "objYawDeg": 313.4,
+   "goalR": 0.408,
+   "goalThetaDeg": 173.8
+  },
+  {
+   "shape": 0,
+   "size": 0.036,
+   "objR": 0.324,
+   "objThetaDeg": 133.3,
+   "objYawDeg": 98.2,
+   "goalR": 0.215,
+   "goalThetaDeg": 314.7
+  },
+  {
+   "shape": 1,
+   "size": 0.045,
+   "objR": 0.389,
+   "objThetaDeg": 186.0,
+   "objYawDeg": 251.9,
+   "goalR": 0.298,
+   "goalThetaDeg": 260.9
+  },
+  {
+   "shape": 2,
+   "size": 0.048,
+   "objR": 0.39,
+   "objThetaDeg": 36.1,
+   "objYawDeg": 158.1,
+   "goalR": 0.337,
+   "goalThetaDeg": 330.0
+  },
+  {
+   "shape": 3,
+   "size": 0.058,
+   "objR": 0.389,
+   "objThetaDeg": 310.0,
+   "objYawDeg": 116.8,
+   "goalR": 0.246,
+   "goalThetaDeg": 160.4
+  },
+  {
+   "shape": 1,
+   "size": 0.064,
+   "objR": 0.366,
+   "objThetaDeg": 291.2,
+   "objYawDeg": 322.8,
+   "goalR": 0.356,
+   "goalThetaDeg": 25.2
+  },
+  {
+   "shape": 2,
+   "size": 0.034,
+   "objR": 0.224,
+   "objThetaDeg": 287.1,
+   "objYawDeg": 264.9,
+   "goalR": 0.348,
+   "goalThetaDeg": 174.4
+  },
+  {
+   "shape": 0,
+   "size": 0.061,
+   "objR": 0.318,
+   "objThetaDeg": 236.1,
+   "objYawDeg": 31.7,
+   "goalR": 0.37,
+   "goalThetaDeg": 199.1
+  },
+  {
+   "shape": 3,
+   "size": 0.052,
+   "objR": 0.239,
+   "objThetaDeg": 199.1,
+   "objYawDeg": 242.4,
+   "goalR": 0.205,
+   "goalThetaDeg": 344.1
+  },
+  {
+   "shape": 2,
+   "size": 0.031,
+   "objR": 0.284,
+   "objThetaDeg": 272.5,
+   "objYawDeg": 303.8,
+   "goalR": 0.374,
+   "goalThetaDeg": 238.2
+  },
+  {
+   "shape": 0,
+   "size": 0.038,
+   "objR": 0.313,
+   "objThetaDeg": 108.2,
+   "objYawDeg": 13.7,
+   "goalR": 0.227,
+   "goalThetaDeg": 210.3
+  },
+  {
+   "shape": 1,
+   "size": 0.03,
+   "objR": 0.36,
+   "objThetaDeg": 66.1,
+   "objYawDeg": 281.5,
+   "goalR": 0.419,
+   "goalThetaDeg": 282.3
+  },
+  {
+   "shape": 3,
+   "size": 0.052,
+   "objR": 0.364,
+   "objThetaDeg": 155.4,
+   "objYawDeg": 305.6,
+   "goalR": 0.354,
+   "goalThetaDeg": 292.6
+  },
+  {
+   "shape": 0,
+   "size": 0.028,
+   "objR": 0.252,
+   "objThetaDeg": 358.3,
+   "objYawDeg": 294.1,
+   "goalR": 0.289,
+   "goalThetaDeg": 226.1
+  },
+  {
+   "shape": 1,
+   "size": 0.055,
+   "objR": 0.262,
+   "objThetaDeg": 215.6,
+   "objYawDeg": 25.7,
+   "goalR": 0.316,
+   "goalThetaDeg": 284.1
+  },
+  {
+   "shape": 2,
+   "size": 0.042,
+   "objR": 0.33,
+   "objThetaDeg": 275.1,
+   "objYawDeg": 213.3,
+   "goalR": 0.223,
+   "goalThetaDeg": 226.1
+  },
+  {
+   "shape": 3,
+   "size": 0.062,
+   "objR": 0.399,
+   "objThetaDeg": 162.8,
+   "objYawDeg": 64.2,
+   "goalR": 0.233,
+   "goalThetaDeg": 26.4
+  },
+  {
+   "shape": 1,
+   "size": 0.047,
+   "objR": 0.343,
+   "objThetaDeg": 72.6,
+   "objYawDeg": 202.7,
+   "goalR": 0.375,
+   "goalThetaDeg": 7.0
+  },
+  {
+   "shape": 2,
+   "size": 0.05,
+   "objR": 0.237,
+   "objThetaDeg": 79.1,
+   "objYawDeg": 171.0,
+   "goalR": 0.312,
+   "goalThetaDeg": 272.5
+  },
+  {
+   "shape": 0,
+   "size": 0.039,
+   "objR": 0.317,
+   "objThetaDeg": 7.0,
+   "objYawDeg": 38.4,
+   "goalR": 0.228,
+   "goalThetaDeg": 98.1
+  },
+  {
+   "shape": 3,
+   "size": 0.064,
+   "objR": 0.275,
+   "objThetaDeg": 19.8,
+   "objYawDeg": 336.1,
+   "goalR": 0.272,
+   "goalThetaDeg": 147.3
+  },
+  {
+   "shape": 2,
+   "size": 0.046,
+   "objR": 0.338,
+   "objThetaDeg": 41.9,
+   "objYawDeg": 350.5,
+   "goalR": 0.37,
+   "goalThetaDeg": 77.0
+  },
+  {
+   "shape": 0,
+   "size": 0.039,
+   "objR": 0.244,
+   "objThetaDeg": 355.4,
+   "objYawDeg": 140.2,
+   "goalR": 0.223,
+   "goalThetaDeg": 255.4
+  },
+  {
+   "shape": 1,
+   "size": 0.043,
+   "objR": 0.253,
+   "objThetaDeg": 178.9,
+   "objYawDeg": 180.1,
+   "goalR": 0.319,
+   "goalThetaDeg": 20.2
+  },
+  {
+   "shape": 3,
+   "size": 0.063,
+   "objR": 0.34,
+   "objThetaDeg": 20.3,
+   "objYawDeg": 41.2,
+   "goalR": 0.304,
+   "goalThetaDeg": 244.8
+  },
+  {
+   "shape": 0,
+   "size": 0.058,
+   "objR": 0.259,
+   "objThetaDeg": 177.2,
+   "objYawDeg": 131.2,
+   "goalR": 0.287,
+   "goalThetaDeg": 278.2
+  },
+  {
+   "shape": 1,
+   "size": 0.047,
+   "objR": 0.235,
+   "objThetaDeg": 290.7,
+   "objYawDeg": 236.6,
+   "goalR": 0.231,
+   "goalThetaDeg": 334.4
+  },
+  {
+   "shape": 2,
+   "size": 0.046,
+   "objR": 0.298,
+   "objThetaDeg": 330.7,
+   "objYawDeg": 256.0,
+   "goalR": 0.283,
+   "goalThetaDeg": 248.8
+  },
+  {
+   "shape": 3,
+   "size": 0.053,
+   "objR": 0.398,
+   "objThetaDeg": 2.4,
+   "objYawDeg": 343.7,
+   "goalR": 0.236,
+   "goalThetaDeg": 47.8
+  },
+  {
+   "shape": 1,
+   "size": 0.03,
+   "objR": 0.299,
+   "objThetaDeg": 359.5,
+   "objYawDeg": 96.8,
+   "goalR": 0.24,
+   "goalThetaDeg": 243.6
+  },
+  {
+   "shape": 2,
+   "size": 0.045,
+   "objR": 0.316,
+   "objThetaDeg": 116.4,
+   "objYawDeg": 155.1,
+   "goalR": 0.322,
+   "goalThetaDeg": 260.6
+  },
+  {
+   "shape": 0,
+   "size": 0.049,
+   "objR": 0.265,
+   "objThetaDeg": 319.2,
+   "objYawDeg": 132.6,
+   "goalR": 0.215,
+   "goalThetaDeg": 129.0
+  },
+  {
+   "shape": 3,
+   "size": 0.059,
+   "objR": 0.206,
+   "objThetaDeg": 239.7,
+   "objYawDeg": 98.6,
+   "goalR": 0.333,
+   "goalThetaDeg": 45.9
+  },
+  {
+   "shape": 2,
+   "size": 0.059,
+   "objR": 0.259,
+   "objThetaDeg": 93.0,
+   "objYawDeg": 126.7,
+   "goalR": 0.266,
+   "goalThetaDeg": 259.6
+  },
+  {
+   "shape": 0,
+   "size": 0.035,
+   "objR": 0.321,
+   "objThetaDeg": 258.6,
+   "objYawDeg": 37.4,
+   "goalR": 0.415,
+   "goalThetaDeg": 299.3
+  },
+  {
+   "shape": 1,
+   "size": 0.049,
+   "objR": 0.293,
+   "objThetaDeg": 347.8,
+   "objYawDeg": 67.4,
+   "goalR": 0.409,
+   "goalThetaDeg": 273.6
+  },
+  {
+   "shape": 3,
+   "size": 0.063,
+   "objR": 0.408,
+   "objThetaDeg": 63.6,
+   "objYawDeg": 249.7,
+   "goalR": 0.227,
+   "goalThetaDeg": 87.5
+  },
+  {
+   "shape": 0,
+   "size": 0.028,
+   "objR": 0.268,
+   "objThetaDeg": 332.0,
+   "objYawDeg": 127.8,
+   "goalR": 0.274,
+   "goalThetaDeg": 62.6
+  },
+  {
+   "shape": 1,
+   "size": 0.03,
+   "objR": 0.309,
+   "objThetaDeg": 173.1,
+   "objYawDeg": 83.4,
+   "goalR": 0.351,
+   "goalThetaDeg": 345.5
+  },
+  {
+   "shape": 2,
+   "size": 0.033,
+   "objR": 0.389,
+   "objThetaDeg": 319.0,
+   "objYawDeg": 11.5,
+   "goalR": 0.248,
+   "goalThetaDeg": 193.8
+  },
+  {
+   "shape": 3,
+   "size": 0.046,
+   "objR": 0.362,
+   "objThetaDeg": 359.8,
+   "objYawDeg": 167.2,
+   "goalR": 0.278,
+   "goalThetaDeg": 173.5
+  },
+  {
+   "shape": 1,
+   "size": 0.042,
+   "objR": 0.254,
+   "objThetaDeg": 182.4,
+   "objYawDeg": 97.4,
+   "goalR": 0.3,
+   "goalThetaDeg": 105.7
+  },
+  {
+   "shape": 2,
+   "size": 0.048,
+   "objR": 0.27,
+   "objThetaDeg": 245.7,
+   "objYawDeg": 217.6,
+   "goalR": 0.341,
+   "goalThetaDeg": 104.4
+  },
+  {
+   "shape": 0,
+   "size": 0.055,
+   "objR": 0.217,
+   "objThetaDeg": 130.3,
+   "objYawDeg": 313.8,
+   "goalR": 0.257,
+   "goalThetaDeg": 207.1
+  },
+  {
+   "shape": 3,
+   "size": 0.059,
+   "objR": 0.323,
+   "objThetaDeg": 356.0,
+   "objYawDeg": 146.6,
+   "goalR": 0.241,
+   "goalThetaDeg": 45.4
+  },
+  {
+   "shape": 2,
+   "size": 0.065,
+   "objR": 0.334,
+   "objThetaDeg": 21.3,
+   "objYawDeg": 102.8,
+   "goalR": 0.332,
+   "goalThetaDeg": 281.0
+  },
+  {
+   "shape": 0,
+   "size": 0.031,
+   "objR": 0.347,
+   "objThetaDeg": 359.2,
+   "objYawDeg": 321.4,
+   "goalR": 0.41,
+   "goalThetaDeg": 205.4
+  },
+  {
+   "shape": 1,
+   "size": 0.059,
+   "objR": 0.334,
+   "objThetaDeg": 258.5,
+   "objYawDeg": 81.3,
+   "goalR": 0.324,
+   "goalThetaDeg": 126.2
+  },
+  {
+   "shape": 3,
+   "size": 0.037,
+   "objR": 0.247,
+   "objThetaDeg": 209.3,
+   "objYawDeg": 130.6,
+   "goalR": 0.347,
+   "goalThetaDeg": 74.4
+  },
+  {
+   "shape": 0,
+   "size": 0.031,
+   "objR": 0.267,
+   "objThetaDeg": 51.6,
+   "objYawDeg": 50.7,
+   "goalR": 0.402,
+   "goalThetaDeg": 89.3
+  },
+  {
+   "shape": 1,
+   "size": 0.051,
+   "objR": 0.314,
+   "objThetaDeg": 131.2,
+   "objYawDeg": 162.3,
+   "goalR": 0.221,
+   "goalThetaDeg": 81.6
+  },
+  {
+   "shape": 2,
+   "size": 0.051,
+   "objR": 0.225,
+   "objThetaDeg": 319.5,
+   "objYawDeg": 6.5,
+   "goalR": 0.351,
+   "goalThetaDeg": 244.0
+  },
+  {
+   "shape": 3,
+   "size": 0.038,
+   "objR": 0.405,
+   "objThetaDeg": 126.6,
+   "objYawDeg": 306.7,
+   "goalR": 0.361,
+   "goalThetaDeg": 151.6
+  }
+ ]
+}
